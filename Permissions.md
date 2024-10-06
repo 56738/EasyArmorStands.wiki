@@ -1,5 +1,3 @@
-# Permissions
-
 Usually, it is enough to assign the `easyarmorstands.survival` or `easyarmorstands.creative` permission depending on the
 type of your server. You only need to grant or deny the specific permissions below if you want to customize this.
 
