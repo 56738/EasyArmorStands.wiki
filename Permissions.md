@@ -90,10 +90,13 @@ lower case and removing underscores.
 | `easyarmorstands.property.name.visible`             | Allow editing easyarmorstands:entity/custom_name/visible       | `easyarmorstands.creative`  |
 | `easyarmorstands.property.scale`                    | Allow editing easyarmorstands:entity/scale                     | *op*                        |
 | `easyarmorstands.property.silent`                   | Allow editing easyarmorstands:entity/silent                    | `easyarmorstands.creative`  |
+| `easyarmorstands.property.tags`                     | Allow editing easyarmorstands:entity/tags                      | *op*                        |
 | `easyarmorstands.property.visible`                  | Allow editing easyarmorstands:entity/visible                   | `easyarmorstands.survival`  |
 | `easyarmorstands.redo`                              | Allow redoing changes                                          | `easyarmorstands.creative`  |
 | `easyarmorstands.reload`                            | Allow reloading the configuration                              | *op*                        |
 | `easyarmorstands.residence.bypass`                  | Allow bypassing Residence restrictions                         | *op*                        |
+| `easyarmorstands.select`                            | Allow selecting matching entities using a selector             | `easyarmorstands.survival`  |
+| `easyarmorstands.select.tag`                        | Allow selecting entities with a certain tag                    | *op*                        |
 | `easyarmorstands.snap`                              | Allow configuring the snapping increment                       | `easyarmorstands.survival`  |
 | `easyarmorstands.spawn`                             | Allow spawning entities                                        | `easyarmorstands.spawn.*`   |
 | `easyarmorstands.spawn.armorstand`                  | Allow spawning entities of type ARMOR_STAND                    | `easyarmorstands.creative`  |
