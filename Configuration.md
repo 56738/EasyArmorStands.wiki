@@ -52,7 +52,7 @@ Buttons are rescaled if the player is far away.
   How many entities can be selected at once (as a group).
 * `editor.discovery.group.range: 128.0`  
   How large the group selection box may be.
-* `editor.selection.range: 10.0`
+* `editor.selection.range: 10.0`  
   How close an entity needs to be to allow selecting it.
 
 ## Tool
