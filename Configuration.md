@@ -11,24 +11,29 @@
 > [!WARNING]
 > Do not add comments to your configuration.
 > Comments in the configuration file will be lost when it is saved.
+>
+> Do not edit the `_version` section.
+> This is used to automatically migrate files to the latest version.
 
 The configuration is located in `plugins/EasyArmorStands/config.yml`.  
 This file is automatically created on server startup.
 
-# config.yml
+# Configuration files
 
-## Discovery
+## config.yml
+
+### Discovery
 Scanning selectable entities near the player.
 
 * `editor.discovery.limit: 128`  
   How many entity selection buttons may be displayed to a player.
 
-## Menu
+### Menu
 
 * `editor.menu.background:`  
   The item which is used to fill empty slots in all menus.
 
-## Button
+### Button
 Particles or display entities which can be clicked.
 
 * `editor.button.interpolation-ticks: 1`  
@@ -38,7 +43,7 @@ Particles or display entities which can be clicked.
 * `editor.button.threshold: 0.1`  
   How close the cursor must be to a button to be able to click it.
 
-## Scale
+### Scale
 Buttons are rescaled if the player is far away.
 
 * `editor.scale.max-distance: 64.0`  
@@ -46,7 +51,7 @@ Buttons are rescaled if the player is far away.
 * `editor.scale.min-distance: 5.0`  
   Buttons stop getting smaller when the player is this close.
 
-## Selection
+### Selection
 
 * `editor.selection.group.limit: 64`  
   How many entities can be selected at once (as a group).
@@ -55,19 +60,19 @@ Buttons are rescaled if the player is far away.
 * `editor.selection.range: 10.0`  
   How close an entity needs to be to allow selecting it.
 
-## Tool
+### Tool
 
 * `editor.tool:`  
-  The item which is used as a tool.
+  The [item](#item) which is used as a tool.
 
-## Message
+### Message
 
 * `message.format:`  
   Styling used for messages. `<message>` is replaced with the message. Uses [MiniMessage](https://docs.advntr.dev/minimessage/format.html).
 * `message.server-side-translation: true`  
   Whether the server should translate messages. Only disable this if your resource pack contains the EasyArmorStands translations.
 
-## Update check
+### Update check
 Automatically looks for updates.
 
 > [!NOTE]
@@ -78,13 +83,22 @@ Automatically looks for updates.
 * `update-check.enabled: true`  
   Periodically look for updates.
 
-## Version
-Stores the current version of your configuration. Used to check whether your configuration needs to be updated to a new format or game version.
+## properties.yml
+Contains configuration for all property types, including the items used to display them in the menu.
 
-> [!CAUTION]
-> Do not edit these versions yourself.
+## menu/
+Contains layout definitions of all menus.
 
-* `version.config`  
-  Current version of the configuration format.
-* `version.game`  
-  Current game version of your configuration. Used to update item stacks.
+# Types
+
+## Item
+All places where items can be configured support the following keys:
+
+* `type`
+* `name`  
+  Uses [MiniMessage](https://docs.advntr.dev/minimessage/format.html).
+* `description`  
+  Uses [MiniMessage](https://docs.advntr.dev/minimessage/format.html).
+* `data`
+* `amount`
+* `custom-model-data`
