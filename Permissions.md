@@ -43,6 +43,7 @@ lower case and removing underscores.
 | `easyarmorstands.help`                              | Allow using the help command                                   | `easyarmorstands.edit`      |
 | `easyarmorstands.history`                           | Allow showing the history                                      | `easyarmorstands.edit`      |
 | `easyarmorstands.info`                              | Allow viewing details of the selected entity                   | `easyarmorstands.edit`      |
+| `easyarmorstands.lands.bypass`                      | Allow bypassing Lands restrictions                             | *op*                        |
 | `easyarmorstands.open`                              | Allow opening the menu                                         | `easyarmorstands.edit`      |
 | `easyarmorstands.plotsquared.bypass`                | Allow bypassing PlotSquared restrictions                       | *op*                        |
 | `easyarmorstands.property.armorstand.arms`          | Allow editing easyarmorstands:armor_stand/arms                 | `easyarmorstands.survival`  |
