@@ -37,6 +37,9 @@ lower case and removing underscores.
 | `easyarmorstands.edit.itemdisplay`                  | Allow editing entities of type ITEM_DISPLAY                    | `easyarmorstands.creative`  |
 | `easyarmorstands.edit.textdisplay`                  | Allow editing entities of type TEXT_DISPLAY                    | `easyarmorstands.creative`  |
 | `easyarmorstands.edit.<type>`                       | Allow editing entities of type <type>                          | *op*                        |
+| `easyarmorstands.fancyholograms.destroy`            | Allow destroying FancyHolograms holograms                      | *op*                        |
+| `easyarmorstands.fancyholograms.edit`               | Allow editing FancyHolograms holograms                         | *op*                        |
+| `easyarmorstands.fancyholograms.spawn`              | Allow spawning FancyHolograms holograms                        | *op*                        |
 | `easyarmorstands.give`                              | Allow spawning the tool item                                   | `easyarmorstands.survival`  |
 | `easyarmorstands.griefdefender.bypass`              | Allow bypassing GriefDefender restrictions                     | *op*                        |
 | `easyarmorstands.group`                             | Allow editing groups of entities                               | `easyarmorstands.edit`      |
