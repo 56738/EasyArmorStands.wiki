@@ -78,6 +78,7 @@ lower case and removing underscores.
 | `easyarmorstands.property.display.text.seethrough`  | Allow editing easyarmorstands:text_display/see_through         | `easyarmorstands.creative`  |
 | `easyarmorstands.property.display.text.shadow`      | Allow editing easyarmorstands:text_display/shadow              | `easyarmorstands.creative`  |
 | `easyarmorstands.property.display.translation`      | Allow editing easyarmorstands:display/translation              | `easyarmorstands.creative`  |
+| `easyarmorstands.property.display.viewrange`        | Allow editing easyarmorstands:display/view_range               | `easyarmorstands.creative`  |
 | `easyarmorstands.property.equipment.body`           | Allow editing easyarmorstands:entity/equipment/body            | `easyarmorstands.survival`  |
 | `easyarmorstands.property.equipment.chest`          | Allow editing easyarmorstands:entity/equipment/chest           | `easyarmorstands.survival`  |
 | `easyarmorstands.property.equipment.feet`           | Allow editing easyarmorstands:entity/equipment/feet            | `easyarmorstands.survival`  |
