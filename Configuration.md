@@ -79,6 +79,13 @@ Automatically looks for updates.
 * `update-check.enabled: true`  
   Periodically look for updates.
 
+### Integration
+
+Integrations can be enabled or disabled in the `integration` section.
+
+> [!NOTE]
+> Changes in the `integration` section are not applied on `/eas reload`. Restart your server after making changes.
+
 ## properties.yml
 Contains configuration for all property types, including the items used to display them in the menu.
 
