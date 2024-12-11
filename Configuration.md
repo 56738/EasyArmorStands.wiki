@@ -1,7 +1,3 @@
-> [!IMPORTANT]
-> This page refers to a future version.
-> Refer to [README.md](https://github.com/56738/EasyArmorStands/blob/83a827a5355f6e4efe889aaa359558384a4df6b4/README.md#configuration) for now.
-
 > [!NOTE]
 > Configuration was changed in v2.4.0.
 > Make sure you are using the latest version.
