@@ -10,7 +10,7 @@ Be careful when allowing additional permissions on survival mode servers.
 Permissions are granted by default if a player also has the permission in the *Included in* column (or is OP).
 
 Entity type names for permissions such as `easyarmorstands.destroy.<type>` are obtained by taking
-the [Bukkit entity type name](https://jd.papermc.io/paper/1.21.1/org/bukkit/entity/EntityType.html), converting it to
+the [Bukkit entity type name](https://jd.papermc.io/paper/1.21.5/org/bukkit/entity/EntityType.html), converting it to
 lower case and removing underscores.
 
 | Permission                                          | Description                                                    | Included in                 |
