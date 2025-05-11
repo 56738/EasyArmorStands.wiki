@@ -15,7 +15,7 @@ The EasyArmorStands API is available in the [TrainCarts](https://github.com/berg
 <dependency>
   <groupId>me.m56738</groupId>
   <artifactId>easyarmorstands-api</artifactId>
-  <version>2.0.3</version>
+  <version>2.5.0</version>
   <scope>provided</scope>
 </dependency>
 ```
@@ -27,5 +27,5 @@ maven("https://ci.mg-dev.eu/plugin/repository/everything")
 ```
 
 ```kts
-compileOnly("me.m56738:easyarmorstands-api:2.0.3")
+compileOnly("me.m56738:easyarmorstands-api:2.5.0")
 ```
