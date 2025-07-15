@@ -27,5 +27,5 @@ maven("https://ci.mg-dev.eu/plugin/repository/everything")
 ```
 
 ```kts
-compileOnly("me.m56738:easyarmorstands-api:2.5.0")
+compileOnly("me.m56738:easyarmorstands-api:2.5.1")
 ```
