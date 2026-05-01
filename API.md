@@ -1,13 +1,13 @@
 # Dependency
 
-The EasyArmorStands API is available in the [TrainCarts](https://github.com/bergerhealer/TrainCarts) Maven repository:
+The EasyArmorStands API is available in a Maven repository:
 
 ## Maven
 
 ```xml
 <repository>
-    <id>mgdev-repo</id>
-    <url>https://ci.mg-dev.eu/plugin/repository/everything</url>
+    <id>m56738-repo</id>
+    <url>https://repo.56738.me/repository/maven-public/</url>
 </repository>
 ```
 
@@ -15,7 +15,7 @@ The EasyArmorStands API is available in the [TrainCarts](https://github.com/berg
 <dependency>
   <groupId>me.m56738</groupId>
   <artifactId>easyarmorstands-api</artifactId>
-  <version>2.5.1</version>
+  <version>3.0.0</version>
   <scope>provided</scope>
 </dependency>
 ```
@@ -23,9 +23,9 @@ The EasyArmorStands API is available in the [TrainCarts](https://github.com/berg
 ## Gradle
 
 ```kts
-maven("https://ci.mg-dev.eu/plugin/repository/everything")
+maven("https://repo.56738.me/repository/maven-public/")
 ```
 
 ```kts
-compileOnly("me.m56738:easyarmorstands-api:2.5.1")
+compileOnly("me.m56738:easyarmorstands-api:3.0.0")
 ```
